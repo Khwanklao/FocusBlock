@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- พื้นหลังโทนมืดเข้ากับธีม FocusBlock -->
+    <path
+        android:fillColor="#0F111A"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- วงแสงพื้นหลังจางๆ ด้านใน -->
+    <path
+        android:fillColor="#1A1D2B"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <path
+        android:fillColor="#251F47"
+        android:fillAlpha="0.55"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+</vector>

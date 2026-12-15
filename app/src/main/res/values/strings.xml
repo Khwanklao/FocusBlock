@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FocusBlock</string>
+    <string name="accessibility_service_label">FocusBlock ตัวช่วยบล็อกแอป</string>
+    <string name="accessibility_service_description">ใช้ตรวจจับแอปที่เปิดอยู่ระหว่างช่วงโฟกัส เพื่อบล็อกแอปที่คุณเลือกไว้ชั่วคราว</string>
+</resources>
